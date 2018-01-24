@@ -1,0 +1,1 @@
+Welcome to the django-1.11.5-crud-ajax-login-register wiki!
