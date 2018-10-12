@@ -1,1 +1,11 @@
-Welcome to the django-2.1-crud-ajax-login-register wiki!
+# Welcome To to Django application
+
+### This application based on MySQL, python(Django), JavaScript(JQuery), CSS, Bootstrap
+
+### For Beginner it will be best application
+
+## How To set up Django application(Ubuntu)
+### 1. sudo apt install python3-pip -y
+### 2.pip install Django==2.1
+### 3.django-admin startproject sampleproject
+### pip3 install --upgrade pip
