@@ -6,6 +6,6 @@
 
 ## How To set up Django application(Ubuntu)
 ### 1. sudo apt install python3-pip -y
-### 2.pip install Django==2.1
+### 2.pip install Django==4.1.1
 ### 3.django-admin startproject sampleproject
 ### pip3 install --upgrade pip
